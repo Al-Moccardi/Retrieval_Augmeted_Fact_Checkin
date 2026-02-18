@@ -1,0 +1,10 @@
+# Ignore local environment and JSON data files
+.env
+*.json
+.venv
+# Additional common ignores
+.streamlit/
+__pycache__/
+*.sqlite3
+*.joblib
+data/

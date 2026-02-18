@@ -1,0 +1,25 @@
+meta {
+  name: Factcheck Start (async, fast mode)
+  type: http
+  seq: 25
+}
+
+post {
+  url: {{baseUrl}}/cases/{{caseId}}/factcheck/start
+}
+
+headers {
+  Content-Type: application/json
+  Accept: application/json
+}
+
+body:json {
+  {
+    "fast_mode": true,
+    "qual_batch_size": 24,
+    "qual_max_concurrency": 6,
+    "weights": null
+  }
+}
+
+# Copy job_id from response into env var jobId.

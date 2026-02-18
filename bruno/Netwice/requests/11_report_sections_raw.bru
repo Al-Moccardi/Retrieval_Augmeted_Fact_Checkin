@@ -1,0 +1,13 @@
+meta {
+  name: Inspect Report Sections (raw)
+  type: http
+  seq: 11
+}
+
+get {
+  url: {{baseUrl}}/cases/{{caseId}}/debug/report/sections/raw
+}
+
+headers {
+  Accept: application/json
+}

@@ -1,0 +1,13 @@
+meta {
+  name: Ingest Case (fast, no web enrich)
+  type: http
+  seq: 24
+}
+
+post {
+  url: {{baseUrl}}/cases/{{caseId}}/ingest?enrich_web=false
+}
+
+headers {
+  Accept: application/json
+}

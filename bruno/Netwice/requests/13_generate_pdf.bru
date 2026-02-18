@@ -1,0 +1,11 @@
+meta {
+  name: Generate PDF Report
+  type: http
+  seq: 15
+}
+
+get {
+  url: {{baseUrl}}/cases/{{caseId}}/report/pdf?bank_name={{bankName}}
+}
+
+# This returns application/pdf. In Bruno, use "Save response" to download.

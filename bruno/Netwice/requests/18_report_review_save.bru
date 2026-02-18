@@ -1,0 +1,23 @@
+meta {
+  name: Save Report Review
+  type: http
+  seq: 31
+}
+
+post {
+  url: {{baseUrl}}/cases/{{caseId}}/report/review
+}
+
+headers {
+  Content-Type: application/json
+  Accept: application/json
+}
+
+body:json {
+  {
+    "report_kind": "fact_checking",
+    "rating_1_10": 8,
+    "judgement": "Adeguata con riserve",
+    "feedback": "Buon report ma servono integrazioni su evidenze finanziarie."
+  }
+}

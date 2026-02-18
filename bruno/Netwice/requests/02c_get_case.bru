@@ -1,0 +1,13 @@
+meta {
+  name: Get Case
+  type: http
+  seq: 22
+}
+
+get {
+  url: {{baseUrl}}/cases/{{caseId}}
+}
+
+headers {
+  Accept: application/json
+}

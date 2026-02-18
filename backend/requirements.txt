@@ -1,0 +1,39 @@
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+pydantic==2.10.4
+python-dotenv==1.0.1
+requests==2.32.3
+openai>=2.0.0,<3.0.0
+pandas==2.2.3
+numpy==2.2.0
+scikit-learn==1.5.2
+python-multipart==0.0.9
+
+python-docx==1.1.2
+python-pptx==1.0.2
+openpyxl==3.1.5
+pypdf>=4.0.0
+
+# PDF report generation
+reportlab==4.2.5
+
+# QR code + image handling (loghi e QR nel PDF)
+qrcode[pil]==7.4.2
+Pillow==10.4.0
+
+# Arricchimento web (SerpAPI + scraping)
+beautifulsoup4==4.12.3
+lxml==5.3.0
+
+chromadb==0.5.23
+posthog==5.4.0
+
+# Embedding multilingua
+sentence-transformers==2.7.0
+
+faster-whisper==1.0.3
+soundfile==0.13.1
+
+torchvision
+torchaudio
+

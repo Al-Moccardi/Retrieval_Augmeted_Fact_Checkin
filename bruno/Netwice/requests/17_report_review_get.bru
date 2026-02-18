@@ -1,0 +1,13 @@
+meta {
+  name: Get Report Review
+  type: http
+  seq: 30
+}
+
+get {
+  url: {{baseUrl}}/cases/{{caseId}}/report/review?report_kind=fact_checking
+}
+
+headers {
+  Accept: application/json
+}

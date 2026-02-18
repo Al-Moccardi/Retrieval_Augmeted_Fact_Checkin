@@ -1,0 +1,11 @@
+meta {
+  name: Export Case ZIP
+  type: http
+  seq: 29
+}
+
+get {
+  url: {{baseUrl}}/cases/{{caseId}}/export
+}
+
+# This returns application/zip. In Bruno, use "Save response".

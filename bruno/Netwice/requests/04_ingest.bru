@@ -1,0 +1,13 @@
+meta {
+  name: Ingest Case (build indexes)
+  type: http
+  seq: 4
+}
+
+post {
+  url: {{baseUrl}}/cases/{{caseId}}/ingest
+}
+
+headers {
+  Accept: application/json
+}

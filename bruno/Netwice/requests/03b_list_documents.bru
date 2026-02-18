@@ -1,0 +1,13 @@
+meta {
+  name: List Uploaded Documents
+  type: http
+  seq: 23
+}
+
+get {
+  url: {{baseUrl}}/cases/{{caseId}}/documents
+}
+
+headers {
+  Accept: application/json
+}

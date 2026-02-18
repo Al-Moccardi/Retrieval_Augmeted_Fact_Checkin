@@ -1,0 +1,13 @@
+meta {
+  name: Get Followups Top10
+  type: http
+  seq: 26
+}
+
+get {
+  url: {{baseUrl}}/cases/{{caseId}}/followups?limit=10
+}
+
+headers {
+  Accept: application/json
+}

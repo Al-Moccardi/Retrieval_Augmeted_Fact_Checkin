@@ -1,0 +1,13 @@
+meta {
+  name: Inspect Case Summary (qualitative)
+  type: http
+  seq: 10
+}
+
+get {
+  url: {{baseUrl}}/cases/{{caseId}}/debug/summary
+}
+
+headers {
+  Accept: application/json
+}

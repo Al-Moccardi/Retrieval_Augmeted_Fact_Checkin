@@ -1,0 +1,13 @@
+meta {
+  name: Factcheck Job Status
+  type: http
+  seq: 6
+}
+
+get {
+  url: {{baseUrl}}/factcheck/jobs/{{jobId}}
+}
+
+headers {
+  Accept: application/json
+}

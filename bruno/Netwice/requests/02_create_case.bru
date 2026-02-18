@@ -1,0 +1,22 @@
+meta {
+  name: Create Case
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{baseUrl}}/cases/create
+}
+
+headers {
+  Content-Type: application/json
+  Accept: application/json
+}
+
+body:json {
+  {
+    "case_id": "{{caseId}}",
+    "customer_name": "{{caseId}}",
+    "bank_name": "{{bankName}}"
+  }
+}

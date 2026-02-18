@@ -1,0 +1,13 @@
+meta {
+  name: Inspect All Qualitative Assessments
+  type: http
+  seq: 8
+}
+
+get {
+  url: {{baseUrl}}/cases/{{caseId}}/debug/assessments
+}
+
+headers {
+  Accept: application/json
+}

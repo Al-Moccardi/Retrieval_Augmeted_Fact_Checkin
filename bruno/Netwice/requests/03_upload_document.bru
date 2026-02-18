@@ -1,0 +1,14 @@
+meta {
+  name: Upload Document (PDF)
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{baseUrl}}/cases/{{caseId}}/upload
+}
+
+# In Bruno UI select a file for field "file".
+body:multipart {
+  file: @file
+}

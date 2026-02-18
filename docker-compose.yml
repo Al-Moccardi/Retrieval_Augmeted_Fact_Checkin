@@ -1,0 +1,46 @@
+services:
+  ollama:
+    profiles: ["docker_ollama"]
+    image: ollama/ollama:latest
+    # No host port published to avoid conflicts with a local Ollama on 11434.
+    volumes:
+      - ollama_models:/root/.ollama
+    environment:
+      - OLLAMA_HOST=0.0.0.0
+    healthcheck:
+      test: ["CMD", "sh", "-lc", "ollama list >/dev/null 2>&1 || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 30
+
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    environment:
+      - ANONYMIZED_TELEMETRY=FALSE
+      - CHROMA_ANONYMIZED_TELEMETRY=FALSE
+    volumes:
+      - ./data:/app/data
+      - ./audit:/app/audit
+      - ./vectorstore:/app/vectorstore
+
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    ports:
+      - "8501:8501"
+    env_file:
+      - .env
+    depends_on:
+      - backend
+    volumes:
+      - ./.streamlit:/app/.streamlit:ro
+
+volumes:
+  ollama_models:

@@ -1,0 +1,13 @@
+meta {
+  name: Get Case Metrics
+  type: http
+  seq: 28
+}
+
+get {
+  url: {{baseUrl}}/cases/{{caseId}}/metrics
+}
+
+headers {
+  Accept: application/json
+}

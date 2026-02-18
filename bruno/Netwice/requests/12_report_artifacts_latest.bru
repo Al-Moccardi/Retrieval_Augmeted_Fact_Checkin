@@ -1,0 +1,13 @@
+meta {
+  name: Inspect Report Artifacts (latest.json)
+  type: http
+  seq: 14
+}
+
+get {
+  url: {{baseUrl}}/cases/{{caseId}}/debug/report/artifacts
+}
+
+headers {
+  Accept: application/json
+}
